@@ -12,4 +12,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate exploit metadata without running exploit
-        run: python3 scripts/audit_m3_compat.py
+        run: |
+          python3 scripts/audit_m3_compat.py
+          python3 scripts/test_m3_audit.py
