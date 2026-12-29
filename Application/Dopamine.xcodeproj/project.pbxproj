@@ -1007,44 +1007,12 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		2F11A31F301BFDAF00C1C9F0 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				terminus.h,
-				terminus.m,
-				exploit/common.h,
-				exploit/free_thread.c,
-				exploit/free_thread.h,
-				exploit/krw.c,
-				exploit/krw.h,
-				exploit/phys_oob.c,
-				exploit/phys_oob.h,
-				exploit/poc.c,
-				exploit/poc.h,
-				exploit/socket.c,
-				exploit/socket.h,
-				exploit/surface.c,
-				exploit/surface.h,
-				exploit/utils.c,
-				exploit/utils.h,
-				Info.plist,
-			);
-			target = 2F11A313301BFDAE00C1C9F0 /* momentarius */;
-		};
-		8C3B2DF8301BC05200C979A6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			publicHeaders = (
-				ClearSword.h,
-			);
-			target = 8C3B2DED301BC05200C979A6 /* ClearSword */;
-		};
 		A9B8C7D6000100010000000E /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				third_party/libgrabkernel2/LICENSE,
+				third_party/partial/LICENSE,
 			);
 			publicHeaders = (
 				terminus.h,
@@ -1068,7 +1036,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A9B8C7D60001000100000007 /* terminus */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A9B8C7D6000100010000000E /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 2F11A31F301BFDAF00C1C9F0 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = terminus; sourceTree = "<group>"; };
+		A9B8C7D60001000100000007 /* terminus */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A9B8C7D6000100010000000E /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = terminus; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1970,7 +1938,6 @@
 			);
 			fileSystemSynchronizedGroups = (
 				8C3B2DEF301BC05200C979A6 /* ClearSword */,
-				A9B8C7D60001000100000007 /* terminus */,
 			);
 			name = momentarius;
 			packageProductDependencies = (
